@@ -1,0 +1,7 @@
+{
+  "name": "Smile IT Files Hub",
+  "description": "A modern, production-ready file management dashboard and technical documentation hub for IT teams, featuring real-time AI document analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
